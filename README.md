@@ -1,51 +1,38 @@
 <div align="center">
 
-# Hi 👋, I'm Saurabh Mali
+# Saurabh Mali
 
-### iOS Developer • AI Enthusiast • Building Real-World Applications
+### iOS Engineer · Swift & SwiftUI · Flutter
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=iOS+Developer+%7C+Swift+%26+SwiftUI;AI+Enthusiast+%7C+RAG+%26+LLMs;Building+Mobile+and+AI+Applications;Learning+and+Creating+Every+Day" />
+Building thoughtful mobile apps with clean interfaces and practical features.
+
+[Portfolio](https://saurabh9001.github.io/saurabh-mali-portfolio/) · [LinkedIn](https://www.linkedin.com/in/saurabh-mali-ai/) · [LeetCode](https://leetcode.com/u/saurabh9001/)
 
 </div>
 
----
+## About
 
-## 🚀 About Me
+- 🎓 B.Tech in Artificial Intelligence & Data Science
+- 📱 Focused on iOS development with Swift and SwiftUI; also building with Flutter
+- 🤖 Interested in AI applications, Python, and retrieval-augmented generation
+- 🧩 Enjoy turning ideas into polished, useful products
 
-🎓 B.Tech in Artificial Intelligence & Data Science  
+## Experience
 
-Passionate about building **mobile and AI applications** with focus on clean user experiences and practical solutions.
+**iOS Developer Intern · Accetraa**  
+*June–December 2026 · Completed six-month internship*
 
-- 📱 Building iOS apps using Swift & SwiftUI  
-- 🤖 Exploring AI applications using Python, NLP and RAG  
-- 🔗 Working with REST APIs and integrations  
-- 🎨 Interested in UI/UX, animations and smooth app experiences  
-- 💡 Learning and building real-world products  
+## Selected work
 
----
+- **[UrSaloon](https://apps.apple.com/in/app/ursaloon/id6801470646)** — Salon and spa discovery and booking app
+- **[Flippio](https://apps.apple.com/us/app/flippio/id6767849547)** — SwiftUI memory-matching game
+- **[CodeMind](https://github.com/saurabh9001/CodeMind-)** — AI code intelligence project
+- **[Sanskrit Document RAG](https://github.com/saurabh9001/Retrieval-Augmented-Generation-system-)** — Document question-answering project
 
-## 🚀 Featured Projects
+## Skills
 
-### 📱 Flippio – Published on App Store
+Swift · SwiftUI · Flutter · Dart · Python · REST APIs · AI / RAG
 
-- Memory matching game built using SwiftUI
-- Added animations, score tracking and game state management
+## Connect
 
-🔗 App: https://apps.apple.com/in/app/flippio/id6767849547
-
-### 🤖 CodeMind – AI Code Intelligence
-
-🔗 Repo: https://github.com/saurabh9001/CodeMind-
-
-### 📚 Sanskrit Document RAG
-
-🔗 Repo: https://github.com/saurabh9001/Retrieval-Augmented-Generation-system-
-
----
-
-## 📫 Connect With Me
-
-GitHub: https://github.com/saurabh9001  
-LinkedIn: https://linkedin.com/in/saurabh-mali-ai
-
-⭐ Building mobile and AI applications while continuously learning.
+[Portfolio](https://saurabh9001.github.io/saurabh-mali-portfolio/) · [GitHub](https://github.com/saurabh9001) · [LinkedIn](https://www.linkedin.com/in/saurabh-mali-ai/) · [LeetCode](https://leetcode.com/u/saurabh9001/)
