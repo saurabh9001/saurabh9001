@@ -1,38 +1,31 @@
-<div align="center">
+# Hi, I'm Saurabh
 
-# Saurabh Mali
+I make iOS apps, mostly in Swift and SwiftUI. I finished a 6-month iOS internship at Accetraa Technologies in December 2026, and I'm now looking for a full-time junior iOS developer role.
 
-### iOS Engineer · Swift & SwiftUI · Flutter
+I built my portfolio as a small 3D house you can walk around in: **[saurabhos-ios.vercel.app](https://saurabhos-ios.vercel.app)**
 
-Building thoughtful mobile apps with clean interfaces and practical features.
+## Apps on the App Store
 
-[Portfolio](https://saurabh9001.github.io/saurabh-mali-portfolio/) · [LinkedIn](https://www.linkedin.com/in/saurabh-mali-ai/) · [LeetCode](https://leetcode.com/u/saurabh9001/)
-
-</div>
-
-## About
-
-- 🎓 B.Tech in Artificial Intelligence & Data Science
-- 📱 Focused on iOS development with Swift and SwiftUI; also building with Flutter
-- 🤖 Interested in AI applications, Python, and retrieval-augmented generation
-- 🧩 Enjoy turning ideas into polished, useful products
+- **[Flippio](https://apps.apple.com/in/app/flippio/id6767849547)**: my own app, a memory-matching game built in SwiftUI. The code is [here](https://github.com/saurabh9001/Flippio).
+- **[UrSaloon](https://apps.apple.com/in/app/ursaloon/id6801470646)**: a salon booking app I worked on at Accetraa. It's built in Flutter. I made screens and handled the iOS side, from native Swift code to App Store releases.
 
 ## Experience
 
-**iOS Developer Intern · Accetraa**  
-*June–December 2026 · Completed six-month internship*
+**iOS Developer Intern, Accetraa Technologies** (Jun 2026 – Dec 2026)
 
-## Selected work
+- Took UrSaloon through 11 App Store releases, including TestFlight, signing and review rejections
+- Wrote native Swift code for screen-capture protection, and set up Sign in with Apple and OTP autofill
+- Set up push notifications, deep links, Firebase and Sentry
 
-- **[UrSaloon](https://apps.apple.com/in/app/ursaloon/id6801470646)** — Salon and spa discovery and booking app
-- **[Flippio](https://apps.apple.com/us/app/flippio/id6767849547)** — SwiftUI memory-matching game
-- **[CodeMind](https://github.com/saurabh9001/CodeMind-)** — AI code intelligence project
-- **[Sanskrit Document RAG](https://github.com/saurabh9001/Retrieval-Augmented-Generation-system-)** — Document question-answering project
+## What I use
 
-## Skills
+- **iOS:** Swift, SwiftUI, Xcode
+- **Release:** App Store Connect, TestFlight, Fastlane, GitHub Actions
+- **Services:** Firebase, push notifications, Sentry, REST APIs
+- **Also:** Flutter, Dart, Git, Figma
 
-Swift · SwiftUI · Flutter · Dart · Python · REST APIs · AI / RAG
+I also solve LeetCode problems in Swift and keep them [in this repo](https://github.com/saurabh9001/Daily-LeetCode-Swift).
 
-## Connect
+## Contact
 
-[Portfolio](https://saurabh9001.github.io/saurabh-mali-portfolio/) · [GitHub](https://github.com/saurabh9001) · [LinkedIn](https://www.linkedin.com/in/saurabh-mali-ai/) · [LeetCode](https://leetcode.com/u/saurabh9001/)
+[Email](mailto:saurabhmali9001@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saurabh-mali-ai/) · [LeetCode](https://leetcode.com/u/saurabh9001/)
