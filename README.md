@@ -1,4 +1,4 @@
-<a href="https://saurabhos-ios.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/house-still.webp"><img src="images/house.webp" width="100%" alt="Saurabh Mali. A small 3D Japanese house on an island, going from day to night. Click to open it and walk around."></picture></a>
+<a href="https://saurabhos-ios.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="images/house-still.webp"><source type="image/avif" srcset="images/house.avif"><img src="images/house.webp" width="100%" alt="Saurabh Mali. A small 3D Japanese house on an island, going from day to night. A hand taps a button that says: Click to open my house."></picture></a>
 
 # Hi, I'm Saurabh
 
@@ -33,4 +33,4 @@ I also solve LeetCode problems in Swift and keep them [in this repo](https://git
 
 [Email](mailto:saurabhmali9001@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saurabh-mali-ai/) · [LeetCode](https://leetcode.com/u/saurabh9001/) · [Portfolio](https://saurabhos-ios.vercel.app)
 
-<img src="images/sunset.webp" width="100%" alt="Watching the sunset from the chair by the water.">
+<picture><source type="image/avif" srcset="images/sunset.avif"><img src="images/sunset.webp" width="100%" alt="Watching the sunset from the chair by the water."></picture>
